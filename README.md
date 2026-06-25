@@ -1,4 +1,4 @@
 # moiez
 first repo
 <br>
-my first repository in github
+my first repository in githubs
